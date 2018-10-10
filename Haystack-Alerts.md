@@ -1,0 +1,1 @@
+Document the design and components for the feature request https://github.com/ExpediaDotCom/haystack/issues/550
