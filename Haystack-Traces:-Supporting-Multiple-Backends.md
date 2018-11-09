@@ -1,4 +1,4 @@
-# Limitations of current design
+# Limitations of the current design
 
 * Currently all the backend driver code resides as part of the haystack traces codebase, hence adding more drives can lead to dependency conflicts. 
 * As of now we support a single cassandra cluster as a backend, with increase in the incoming trace data this could be a challenge since scaling cassandra or for that matter any other backend isn't a trivial thing to do. 
