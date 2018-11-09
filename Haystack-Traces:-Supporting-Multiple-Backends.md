@@ -10,7 +10,7 @@ The diagram below shows high level to depict how we plan to change the haystack 
 ![](images/haystack-traces-storage-backend.jpg)
 
 
-# Design Highlights.
+# Design Highlights
 * We plan to have a sidecar container running with the indexer and reader components which is responsible for actually persisting the data in the persistent store and retrieving the data from it. The components talk to the sidecar using grpc - This makes adding more backends easier, where any can write a grpc service with a new backend and update the sidecar used during deployments
 * The cassandra backend we are rewriting in a way that it could write to multiple cassandra clusters in a round robin manner and the reader would do a scatter and gather from all the cassandra clusters - This makes it easier to scale where we can just spin up a new cassandra cluster without having to add nodes to the existing cluster. 
 
