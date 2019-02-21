@@ -3,7 +3,7 @@
 
 The diagram below shows high level overview of haystack integration with expedia's open-source [adaptive-alerting](https://github.com/ExpediaDotCom/haystack-adaptive-alerting) and [alert-management](https://github.com/ExpediaDotCom/alert-manager) system.
 
-![](images/Haystack-AA.png)
+![](images/haystack-aa.png)
 
 
 ## Ideology
