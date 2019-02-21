@@ -2,8 +2,9 @@
 # High Level Architecture
 
 The diagram below shows high level overview of haystack integration with expedia's open-source [adaptive-alerting](https://github.com/ExpediaDotCom/haystack-adaptive-alerting) and [alert-management](https://github.com/ExpediaDotCom/alert-manager) system.
+
 ![](images/Haystack-AA.png)
-![](images/haystack-aa.png)
+
 
 ## Ideology
 The ideology for the above design is to decouple haystack with alerting system, so that any alerting system can be integrated with haystack as per the needs. Only the integration sub-system within haystack needs to be replaced.
